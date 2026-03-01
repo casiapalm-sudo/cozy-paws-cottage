@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Order Online | Cozy Paws Cottage</title>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+
+      <header> 
+        <h1 style="text-align:center">Place Your Order Here!</h1>
+        <nav style="text-align:center">
+            <ul>
+                <a href="menu.html" class="btn">Browse the Menu</a>
+                <a href="our-story.html" class="btn btn-secondary">Our Story</a>
+                <a href="index.html" class="btn btn-third">Home</a>
+            </ul>
+        </nav>
+    </header>  
+    <main>
+        <form action="#" method="POST">
+            <h3>Customer Information</h3>
+
+            <div>
+                <label for="customerName">Full Name:</label>
+                <input type="text" id="customerName" name="customerName" required>
+            </div>
+            <div>
+                <label for="customerEmail">Email Address:</label>
+                <input type="email" id="customerEmail" name="customerEmail" required>
+            </div>
+
+            <h3>Select Your Treats</h3>
+            <div>
+                <input type="checkbox" id="treat1" name="treats" value="nameofTreat">
+                <label for="treat1">Name of Treat (Price)</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="treat2" name="treats" value="nameofTreat2">
+                <label for="treat2">Name of Treat 2 (Price)</label>
+            </div>
+
+            <h3>Delivery Method</h3>
+            <div>
+                <input type="radio" id="pickup" name="deliveryMethod" value="pickup" checked>
+                <label for="pickup">Local Pickup (Free)</label>
+            </div>
+            <div>
+                <input type="radio" id="shipping" name="deliveryMethod" value="shipping">
+                <label for="shipping">Shipping (Cost Calculated at Checkout)</label>
+            </div>
+
+            <h3>Special Instructions or Additional Notes?</h3>
+
+            <div>
+                <textarea id="instructions" name="instructions" rows="4" cols="40" placeholder="Add text..."></textarea>
+            </div>
+            <br>
+            <button type="submit" class="btn">Submit Order</button>
+        </form>
+    </main>
+    </body>
+</html>
